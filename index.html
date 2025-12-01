@@ -1,11 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-</head>
-<body>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MOKA | Diseño Web</title>
     
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-principal" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="navbar-principal">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#top">
+                <img src="https://via.placeholder.com/30x30/fcffff/005187?text=M"    class="d-inline-block align-text-top me-2">
+                <span style="color: #005187; font-weight: 700;">MOKA</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pagina-1">INICIO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pagina-2">SERVICIOS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pagina-3">PORTAFOLIO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pagina-4">CONTACTO</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <div id="top"></div> 
+    
+    <section id="pagina-1" class="seccion d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 col-md-12">
+                    <h2 class="display-3 fw-bold mb-3" style="color: #fcffff;">Páginas Web</h2>
+                    <p class="lead mb-4" style="color: #84b6f4;">¡Somos MOKA!</p>
+                    <p class="mb-4" style="font-size: 1.1rem;">
+                        Creamos páginas web profesionales, atractivas y funcionales para impulsar tu presencia en línea y hacer crecer tu negocio.
+                    </p>
+                    <a href="#pagina-2" class="btn btn-lg" style="background-color: #4d82bc; color: #fcffff;">Ver Servicios</a>
+                </div>
+                <div class="col-lg-5 col-md-12">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pagina-2" class="seccion">
+        <h1>NUESTROS SERVICIOS</h1>
+    </section>
+
+    <section id="pagina-3" class="seccion">
+        <h1>PORTAFOLIO DE TRABAJOS</h1>
+    </section>
+
+    <section id="pagina-4" class="seccion d-flex align-items-center">
+        <div class="container py-5">
+            <h1 class="text-center mb-5">CONTACTO</h1> 
+            <div class="row justify-content-center">
+                <div class="col-md-10 col-lg-8">
+                    <form id="contact-form" class="p-4"> 
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-4">
+                                    <input type="text" class="form-control" id="inputNombre" placeholder="¿Cómo te llamas?" required>
+                                </div>
+                                <div class="mb-4">
+                                    <input type="email" class="form-control" id="inputEmail" placeholder="Correo electrónico" required>
+                                </div>
+                                <div class="mb-4">
+                                    <input type="tel" class="form-control" id="inputTelefono" placeholder="¿Cuál es tu teléfono?" required>
+                                </div>
+                                <div class="mb-4">
+                                    <input type="text" class="form-control" id="inputEmpresa" placeholder="¿Cuál es tu negocio?" required>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="mb-4">
+                                    <textarea class="form-control" id="inputMensaje" rows="8" placeholder="Cuéntanos tu proyecto para poder darte una respuesta más precisa" required></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row align-items-center mt-3">
+                            <div class="col-md-6 d-flex align-items-center">
+                                <div class="form-check me-4">
+                                    <input class="form-check-input" type="checkbox" value="" id="checkPrivacidad" required>
+                                    <label class="form-check-label" for="checkPrivacidad">
+                                        Conozco y acepto la <span style="color: #4d82bc; text-decoration: underline;">política de privacidad</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6 d-flex justify-content-end align-items-center">
+                                <button type="submit" class="btn btn-lg" style="background-color: #4d82bc; border-color: #4d82bc; color: #fcffff; font-weight: 700;">Enviar</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <footer id="main-footer">
+        <p>&copy; 2024 MOKA. Todos los derechos reservados.</p>
+    </footer>
+
 </body>
 </html>

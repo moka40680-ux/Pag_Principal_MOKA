@@ -1,0 +1,122 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+.seccion {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fcffff; 
+    padding-top: 70px; 
+}
+
+
+#pagina-1 { 
+    background-color: #005187; 
+    padding-top: 100px; 
+    align-items: flex-start;
+    justify-content: center; 
+}
+#pagina-2 { 
+    background-color: #4d82bc; 
+}
+#pagina-3 { 
+    background-color: #84b6f4; 
+}
+#pagina-4 { 
+    background-color: #fcffff; /* NUEVO: Fondo blanco */
+    color: #005187; /* NUEVO: Texto oscuro para el título h1 */
+    align-items: center;
+}
+
+
+
+#navbar-principal {
+    background-color: #fcffff !important; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#navbar-principal .navbar-brand span {
+    color: #005187; 
+    font-weight: 700;
+}
+
+
+#navbar-principal .nav-link {
+    color: #005187; 
+    font-weight: 600;
+    margin-right: 15px;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+#navbar-principal .nav-link:hover {
+    background-color: #c4dafa;
+    color: #005187; 
+}
+
+#navbar-principal .nav-link.active {
+    background-color: #4d82bc; 
+    color: #fcffff; 
+    font-weight: 700;
+    border-bottom: 3px solid #84b6f4; 
+}
+
+#main-footer {
+    background-color: #fcffff;
+    color: #005187; 
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #c4dafa; 
+    font-size: 0.9rem;
+}
+
+/* Estilos para el Formulario */
+#contact-form {
+    background-color: transparent;
+    padding: 0; 
+    border-radius: 8px;
+}
+
+#contact-form .form-control {
+    border: none;
+    border-radius: 0;
+    border-bottom: 2px solid #005187; 
+    padding: 10px 0;
+    background-color: transparent !important;
+    color: #005187;
+    transition: border-color 0.3s;
+    height: auto;
+}
+
+#contact-form .form-control::placeholder {
+    color: #4d82bc; 
+    opacity: 1; 
+}
+
+#contact-form .form-control:focus {
+    box-shadow: none;
+    border-color: #84b6f4;
+    background-color: transparent !important;
+}
+
+#contact-form textarea.form-control {
+    resize: none; 
+    min-height: 250px; 
+}
+
+#contact-form .form-check-label {
+  
+    color: #005187;
+    font-size: 0.9rem;
+}
+#contact-form .form-check-input:checked {
+    background-color: #4d82bc;
+    border-color: #4d82bc;
+}
